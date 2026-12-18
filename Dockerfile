@@ -1,4 +1,4 @@
-FROM golang:1.20-alpine AS build
+FROM golang:1.27.5-alpine AS build
 ENV CGO_ENABLED=0
 WORKDIR /go/src/github.com/utilitywarehouse/kafka-topic-applier
 COPY . /go/src/github.com/utilitywarehouse/kafka-topic-applier
